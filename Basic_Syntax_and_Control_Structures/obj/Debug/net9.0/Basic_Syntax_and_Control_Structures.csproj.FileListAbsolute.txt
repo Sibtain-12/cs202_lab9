@@ -1,0 +1,14 @@
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\bin\Debug\net9.0\Basic_Syntax_and_Control_Structures.exe
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\bin\Debug\net9.0\Basic_Syntax_and_Control_Structures.deps.json
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\bin\Debug\net9.0\Basic_Syntax_and_Control_Structures.runtimeconfig.json
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\bin\Debug\net9.0\Basic_Syntax_and_Control_Structures.dll
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\bin\Debug\net9.0\Basic_Syntax_and_Control_Structures.pdb
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\Basic_Syntax_and_Control_Structures.GeneratedMSBuildEditorConfig.editorconfig
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\Basic_Syntax_and_Control_Structures.AssemblyInfoInputs.cache
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\Basic_Syntax_and_Control_Structures.AssemblyInfo.cs
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\Basic_Syntax_and_Control_Structures.csproj.CoreCompileInputs.cache
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\Basic_Syntax_and_Control_Structures.dll
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\refint\Basic_Syntax_and_Control_Structures.dll
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\Basic_Syntax_and_Control_Structures.pdb
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\Basic_Syntax_and_Control_Structures.genruntimeconfig.cache
+D:\STT\cs202_lab9\Basic_Syntax_and_Control_Structures\obj\Debug\net9.0\ref\Basic_Syntax_and_Control_Structures.dll

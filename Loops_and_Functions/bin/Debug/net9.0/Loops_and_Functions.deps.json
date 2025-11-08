@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Loops_and_Functions/1.0.0": {
+        "runtime": {
+          "Loops_and_Functions.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Loops_and_Functions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

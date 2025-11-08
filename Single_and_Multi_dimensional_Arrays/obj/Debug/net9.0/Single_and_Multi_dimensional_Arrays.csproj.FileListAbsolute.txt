@@ -1,0 +1,14 @@
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\bin\Debug\net9.0\Single_and_Multi_dimensional_Arrays.exe
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\bin\Debug\net9.0\Single_and_Multi_dimensional_Arrays.deps.json
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\bin\Debug\net9.0\Single_and_Multi_dimensional_Arrays.runtimeconfig.json
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\bin\Debug\net9.0\Single_and_Multi_dimensional_Arrays.dll
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\bin\Debug\net9.0\Single_and_Multi_dimensional_Arrays.pdb
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\Single_and_Multi_dimensional_Arrays.GeneratedMSBuildEditorConfig.editorconfig
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\Single_and_Multi_dimensional_Arrays.AssemblyInfoInputs.cache
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\Single_and_Multi_dimensional_Arrays.AssemblyInfo.cs
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\Single_and_Multi_dimensional_Arrays.csproj.CoreCompileInputs.cache
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\Single_and_Multi_dimensional_Arrays.dll
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\refint\Single_and_Multi_dimensional_Arrays.dll
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\Single_and_Multi_dimensional_Arrays.pdb
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\Single_and_Multi_dimensional_Arrays.genruntimeconfig.cache
+D:\STT\cs202_lab9\Single_and_Multi_dimensional_Arrays\obj\Debug\net9.0\ref\Single_and_Multi_dimensional_Arrays.dll

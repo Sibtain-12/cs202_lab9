@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\STT\\cs202_lab9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4BE65EE5-5E23-432C-AE6D-AE0FB31F5C2F}|setting_up\\setting_up.csproj|d:\\stt\\cs202_lab9\\setting_up\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BE65EE5-5E23-432C-AE6D-AE0FB31F5C2F}|setting_up\\setting_up.csproj|solutionrelative:setting_up\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AA474D-70CB-41AC-9D35-13C0287B4A58}|Single_and_Multi_dimensional_Arrays\\Single_and_Multi_dimensional_Arrays.csproj|d:\\stt\\cs202_lab9\\single_and_multi_dimensional_arrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AA474D-70CB-41AC-9D35-13C0287B4A58}|Single_and_Multi_dimensional_Arrays\\Single_and_Multi_dimensional_Arrays.csproj|solutionrelative:single_and_multi_dimensional_arrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\STT\\cs202_lab9\\setting_up\\Program.cs",
+              "RelativeDocumentMoniker": "setting_up\\Program.cs",
+              "ToolTip": "D:\\STT\\cs202_lab9\\setting_up\\Program.cs",
+              "RelativeToolTip": "setting_up\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T00:42:57.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\STT\\cs202_lab9\\Single_and_Multi_dimensional_Arrays\\Program.cs",
+              "RelativeDocumentMoniker": "Single_and_Multi_dimensional_Arrays\\Program.cs",
+              "ToolTip": "D:\\STT\\cs202_lab9\\Single_and_Multi_dimensional_Arrays\\Program.cs",
+              "RelativeToolTip": "Single_and_Multi_dimensional_Arrays\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T00:36:34.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

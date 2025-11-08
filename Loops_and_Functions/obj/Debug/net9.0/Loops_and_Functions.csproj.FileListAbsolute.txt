@@ -1,0 +1,14 @@
+D:\STT\cs202_lab9\Loops_and_Functions\bin\Debug\net9.0\Loops_and_Functions.exe
+D:\STT\cs202_lab9\Loops_and_Functions\bin\Debug\net9.0\Loops_and_Functions.deps.json
+D:\STT\cs202_lab9\Loops_and_Functions\bin\Debug\net9.0\Loops_and_Functions.runtimeconfig.json
+D:\STT\cs202_lab9\Loops_and_Functions\bin\Debug\net9.0\Loops_and_Functions.dll
+D:\STT\cs202_lab9\Loops_and_Functions\bin\Debug\net9.0\Loops_and_Functions.pdb
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\Loops_and_Functions.GeneratedMSBuildEditorConfig.editorconfig
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\Loops_and_Functions.AssemblyInfoInputs.cache
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\Loops_and_Functions.AssemblyInfo.cs
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\Loops_and_Functions.csproj.CoreCompileInputs.cache
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\Loops_and_Functions.dll
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\refint\Loops_and_Functions.dll
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\Loops_and_Functions.pdb
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\Loops_and_Functions.genruntimeconfig.cache
+D:\STT\cs202_lab9\Loops_and_Functions\obj\Debug\net9.0\ref\Loops_and_Functions.dll

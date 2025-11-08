@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Single_and_Multi_dimensional_Arrays/1.0.0": {
+        "runtime": {
+          "Single_and_Multi_dimensional_Arrays.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Single_and_Multi_dimensional_Arrays/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

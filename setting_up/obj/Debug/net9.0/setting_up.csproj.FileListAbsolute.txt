@@ -1,0 +1,14 @@
+D:\STT\cs202_lab9\setting_up\bin\Debug\net9.0\setting_up.exe
+D:\STT\cs202_lab9\setting_up\bin\Debug\net9.0\setting_up.deps.json
+D:\STT\cs202_lab9\setting_up\bin\Debug\net9.0\setting_up.runtimeconfig.json
+D:\STT\cs202_lab9\setting_up\bin\Debug\net9.0\setting_up.dll
+D:\STT\cs202_lab9\setting_up\bin\Debug\net9.0\setting_up.pdb
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\setting_up.GeneratedMSBuildEditorConfig.editorconfig
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\setting_up.AssemblyInfoInputs.cache
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\setting_up.AssemblyInfo.cs
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\setting_up.csproj.CoreCompileInputs.cache
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\setting_up.dll
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\refint\setting_up.dll
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\setting_up.pdb
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\setting_up.genruntimeconfig.cache
+D:\STT\cs202_lab9\setting_up\obj\Debug\net9.0\ref\setting_up.dll
